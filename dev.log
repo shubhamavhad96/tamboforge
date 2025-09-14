@@ -1,0 +1,39 @@
+
+> tamboforge@0.1.0 dev
+> next dev
+
+ ⚠ `devIndicators.buildActivity` is deprecated and no longer configurable. Please remove it from next.config.ts.
+ ⚠ `devIndicators.buildActivityPosition` has been renamed to `devIndicators.position`. Please update your next.config.ts file accordingly.
+ ⚠ The `devIndicators` option `buildActivityPosition` ("bottom-right") conflicts with `position` ("bottom-left"). Using `buildActivityPosition` ("bottom-right") for backward compatibility.
+   ▲ Next.js 15.5.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.165:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1466ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.7s (696 modules)
+ GET / 200 in 3071ms
+ ✓ Compiled in 457ms (260 modules)
+ ✓ Compiled in 191ms (260 modules)
+ ✓ Compiled in 381ms (260 modules)
+ ✓ Compiled in 160ms (260 modules)
+ ✓ Compiled in 111ms (260 modules)
+ ✓ Compiled in 127ms (260 modules)
+ ✓ Compiled in 142ms (260 modules)
+ ✓ Compiled in 106ms (260 modules)
+ ✓ Compiled in 103ms (260 modules)
+ ✓ Compiled in 93ms (260 modules)
+ ✓ Compiled in 107ms (260 modules)
+ ✓ Compiled in 162ms (260 modules)
+ ✓ Compiled in 92ms (260 modules)
+ ✓ Compiled in 105ms (260 modules)
+ ✓ Compiled in 105ms (260 modules)
+ ✓ Compiled in 96ms (260 modules)
+ ✓ Compiled in 99ms (260 modules)
+ ✓ Compiled in 125ms (260 modules)
+ ✓ Compiled in 123ms (260 modules)
+ ✓ Compiled in 142ms (260 modules)
+ ✓ Compiled in 138ms (260 modules)
+[?25h
